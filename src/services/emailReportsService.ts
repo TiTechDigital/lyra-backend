@@ -279,7 +279,7 @@ class EmailReportsService {
               <a href="${process.env.FRONTEND_URL}" style="color: #667eea;">Open Lyra App</a> | 
               <a href="${process.env.FRONTEND_URL}/settings" style="color: #667eea;">Manage Preferences</a>
             </p>
-            <p><small>© 2025 Lyra AI. All rights reserved.</small></p>
+            <p><small>© 2027 Lyra AI. All rights reserved.</small></p>
           </div>
         </div>
       </body>
